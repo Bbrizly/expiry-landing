@@ -6,7 +6,7 @@ const screenshots = [
     title: "Dashboard / alerts",
     description: "See what needs attention at a glance",
     icon: LayoutDashboard,
-    image: "/a1.png", // adjust extension if needed
+    image: "/a1.png",
   },
   {
     title: "Scan or quick entry",
@@ -41,14 +41,14 @@ export function ProductSection() {
               key={item.title}
               className="bg-card rounded-2xl border border-border p-6 shadow-sm hover:shadow-md transition-shadow"
             >
-              {/* Full-scale screenshot */}
-              <div className="aspect-[9/16] bg-muted rounded-xl overflow-hidden mb-6 border border-border">
+              {/* Screenshot mockup */}
+              <div className="aspect-[9/16] bg-muted rounded-xl overflow-hidden mb-6 border border-border flex items-center justify-center">
                 <Image
                   src={item.image}
                   alt={item.title}
                   width={720}
                   height={1280}
-                  className="w-full h-full object-cover"
+                  className="h-full w-full object-contain"
                 />
               </div>
 
@@ -56,7 +56,9 @@ export function ProductSection() {
                 <item.icon className="w-4 h-4 text-accent" />
                 {item.title}
               </h3>
-              <p className="mt-2 text-sm text-muted-foreground">{item.description}</p>
+              <p className="mt-2 text-sm text-muted-foreground">
+                {item.description}
+              </p>
             </div>
           ))}
         </div>
