@@ -18,7 +18,7 @@ const features = [
   },
   {
     icon: Sparkles,
-    title: "Promo Recommendations",
+    title: "Recommend promotions",
     description: "Automatically suggests dishes/products to discount, bundle, or feature based on expiring ingredients.",
   },
   {
@@ -61,7 +61,7 @@ export function FeaturesSection() {
         {/* Callout box */}
         <div className="mt-16 bg-card rounded-2xl border border-border p-6 md:p-8 max-w-2xl mx-auto text-center shadow-sm">
           <p className="text-lg font-medium text-foreground">
-            Food waste isn't just sad — it's expensive.
+            Food waste isn't just sad,  it's expensive.
           </p>
           <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
             Globally, about 19% of food is wasted, and food service accounts for ~28% of that waste.

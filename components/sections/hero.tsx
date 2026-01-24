@@ -3,9 +3,9 @@ import { Clock, Zap, Bell, TrendingUp } from "lucide-react"
 
 const highlights = [
   { icon: Clock, text: "Add expiry dates in seconds" },
-  { icon: Zap, text: "Fits any workflow — no training needed" },
+  { icon: Zap, text: "Fits any workflow,  no training needed" },
   { icon: Bell, text: "Instant alerts before items go bad" },
-  { icon: TrendingUp, text: "Promo recommendations that turn waste into sales" },
+  { icon: TrendingUp, text: "Recommend promotions that turn waste into sales" },
 ]
 
 export function HeroSection() {
@@ -17,7 +17,7 @@ export function HeroSection() {
             Stop food waste before it happens.
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto text-pretty">
-            Expiry helps restaurants and bakeries track expiration dates with zero friction — then automatically suggests what to discount or promote so nothing gets thrown out.
+            Expiry helps restaurants and bakeries track expiration dates with zero friction,  then automatically suggests what to discount or promote so nothing gets thrown out.
           </p>
 
           {/* Highlights */}
