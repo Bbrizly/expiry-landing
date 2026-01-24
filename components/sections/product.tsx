@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { LayoutDashboard, ScanLine, Sparkles } from "lucide-react"
 
 const screenshots = [
@@ -5,16 +6,19 @@ const screenshots = [
     title: "Dashboard / alerts",
     description: "See what needs attention at a glance",
     icon: LayoutDashboard,
+    image: "/a1.png", // adjust extension if needed
   },
   {
     title: "Scan or quick entry",
     description: "Add items in seconds, your way",
     icon: ScanLine,
+    image: "/a2.png",
   },
   {
     title: "Promo recommendations",
     description: "Smart suggestions to move inventory",
     icon: Sparkles,
+    image: "/a3.png",
   },
 ]
 
@@ -37,15 +41,21 @@ export function ProductSection() {
               key={item.title}
               className="bg-card rounded-2xl border border-border p-6 shadow-sm hover:shadow-md transition-shadow"
             >
-              {/* Phone mockup placeholder */}
-              <div className="aspect-[9/16] bg-muted rounded-xl flex items-center justify-center mb-6 border border-border">
-                <div className="text-center p-4">
-                  <item.icon className="w-12 h-12 text-accent mx-auto mb-4" />
-                  <p className="text-sm text-muted-foreground font-medium">{item.title}</p>
-                  <p className="text-xs text-muted-foreground mt-1">Screenshot placeholder</p>
-                </div>
+              {/* Full-scale screenshot */}
+              <div className="aspect-[9/16] bg-muted rounded-xl overflow-hidden mb-6 border border-border">
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  width={720}
+                  height={1280}
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
+
+              <h3 className="text-lg font-semibold text-foreground flex items-center gap-2">
+                <item.icon className="w-4 h-4 text-accent" />
+                {item.title}
+              </h3>
               <p className="mt-2 text-sm text-muted-foreground">{item.description}</p>
             </div>
           ))}
